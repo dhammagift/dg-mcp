@@ -16,8 +16,7 @@ The Pāli Suttas and Vinaya for any AI assistant: the Pāli root text line by li
 translations, **six Pāli editions compared word by word**, and **every term as the Suttas themselves define it**.
 The same texts and the same search engine as [dhamma.gift](https://dhamma.gift).
 
-> 🙏 **Offered as Dhamma Dāna**: free, no account, no API key.
-> One address — `https://api.dhamma.gift/mcp` — and your assistant reads the canon itself instead of retelling it from memory.
+Free, no account, no API key — one address, `https://api.dhamma.gift/mcp`, and your assistant reads the canon itself instead of retelling it from memory.
 
 <p align="center">
   <img src="./img/compare-editions.png" alt="SN 56.11 in four Pāli editions side by side, the differing letters highlighted" width="900">
@@ -149,6 +148,3 @@ the Android/iOS app and the Telegram bot read. What the assistant gets is exactl
 - 📱 Apps for Android and iOS · 📖 [Dictionary](https://dict.dhamma.gift) · 🌕 [Uposatha calendar](https://dhamma.gift/uposatha-calendar)
 - 📚 [Principles by the Suttas](https://dhamma.gift/docs/sutta/) · [Glossary](https://dhamma.gift/docs/glossary/) · [llms-full.txt](https://dhamma.gift/llms-full.txt)
 
----
-
-**Sādhu 🙏** — may this gift of the Dhamma bring benefit and happiness to all beings.
