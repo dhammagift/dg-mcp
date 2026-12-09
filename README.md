@@ -84,6 +84,25 @@ gemini mcp add --transport http dhamma-gift https://api.dhamma.gift/mcp
 
 Step-by-step guide with pictures: **[dhamma.gift/docs/tech/mcp](https://dhamma.gift/docs/tech/mcp)**
 
+### 💻 Run it yourself (your own copy, offline)
+
+The server is part of Dhamma.Gift itself, so running the site gives you the MCP server too — the same texts and database, on your machine:
+
+```bash
+git clone https://github.com/dhammagift/dg-node.git
+cd dg-node
+./scripts/setup.sh     # clones the texts, builds the search database dg.db (~900 MB)
+./scripts/start.sh     # → http://localhost:3000, MCP at http://localhost:3000/mcp
+```
+
+Requires Node.js 22.5+, npm and git. Then point your client at `http://localhost:3000/mcp`:
+
+```bash
+claude mcp add --transport http dhamma-gift-local http://localhost:3000/mcp
+```
+
+Full guide: [Installation and running](https://dhamma.gift/docs/installation).
+
 ### 💬 Try asking
 
 - *"How do the Suttas themselves define dukkha? Quote the Pāli."*
