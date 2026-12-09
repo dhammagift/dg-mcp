@@ -9,6 +9,7 @@
 [![Editions](https://img.shields.io/badge/P%C4%81li%20editions-6-7a5c2e)](https://dhamma.gift/docs/compare)
 [![Languages](https://img.shields.io/badge/translations-RU%20%C2%B7%20EN%20%C2%B7%20more-7a5c2e)](https://dhamma.gift/)
 [![Free](https://img.shields.io/badge/no%20key-free%20%C2%B7%20read--only-7a5c2e)](https://dhamma.gift/docs/tech/mcp)
+[![Glama](https://glama.ai/mcp/connectors/gift.dhamma/pali-canon/badges/score.svg)](https://glama.ai/mcp/connectors/gift.dhamma/pali-canon)
 [![Dataset](https://img.shields.io/badge/dataset-CC%20BY%204.0-7a5c2e)](https://huggingface.co/datasets/dhammagift/dg-dataset)
 
 The Pāli Suttas and Vinaya for any AI assistant: the Pāli root text line by line with Russian and English
@@ -78,6 +79,8 @@ gemini mcp add --transport http dhamma-gift https://api.dhamma.gift/mcp
   }
 }
 ```
+
+🧪 **Try it before connecting**: on [Glama](https://glama.ai/mcp/connectors/gift.dhamma/pali-canon) you can browse the tools, see the quality score and call them online in the MCP Inspector.
 
 Step-by-step guide with pictures: **[dhamma.gift/docs/tech/mcp](https://dhamma.gift/docs/tech/mcp)**
 
