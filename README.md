@@ -1,7 +1,7 @@
 # Dhamma.Gift — Pāli Canon MCP Server
 
 <p align="center">
-  <img src="https://dhamma.gift/assets/img/pwa-bold-monocolor-192.png" alt="Dhamma.Gift logo" width="128" height="128">
+  <img src="./img/logo.png" alt="Dhamma.Gift logo" width="128" height="128">
 </p>
 
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-gift.dhamma%2Fpali--canon-7a5c2e)](https://registry.modelcontextprotocol.io/v0/servers?search=gift.dhamma)
