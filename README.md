@@ -70,6 +70,8 @@ gemini extensions install https://github.com/dhammagift/dg-mcp
 
 **⚫ Grok** — [grok.com/connectors](https://grok.com/connectors) → *New Connector → Custom*, the address above, no authentication.
 
+**🟠 Mistral Le Chat** — *Connectors → + Add Connector → Custom MCP Connector*: name `dhamma-gift`, the address above, no authentication.
+
 **🖱️ Cursor, VS Code, Windsurf and other clients** — add a remote MCP server:
 
 ```json
