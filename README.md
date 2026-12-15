@@ -13,7 +13,7 @@
 [![Dataset](https://img.shields.io/badge/dataset-CC%20BY%204.0-7a5c2e)](https://huggingface.co/datasets/dhammagift/dg-dataset)
 
 The Pāli Suttas and Vinaya for any AI assistant: the Pāli root text line by line with Russian and English
-translations, **six Pāli editions compared word by word**, and **every term as the Suttas themselves define it**.
+translations, **six Pāli editions compared word by word**, and **every term as the Suttas and the Vinaya define it**.
 The same texts and the same search engine as [dhamma.gift](https://dhamma.gift).
 
 Free, no account, no API key — one address, `https://api.dhamma.gift/mcp`, and your assistant reads the canon itself instead of retelling it from memory.
@@ -28,7 +28,7 @@ Free, no account, no API key — one address, `https://api.dhamma.gift/mcp`, and
 - 📜 **Six Pāli editions, word by word** — Siam Rath (Thailand), Buddha Jayanti (Sri Lanka), Chaṭṭha Saṅgāyana
   (Myanmar), the Mahāsaṅgīti (as printed in 2005 and in digital form) and the PTS editions, for the whole canon, with the
   differing words marked and each edition's license stated. No other MCP server does this.
-- 📖 **A term by the Suttas' own definition** — for ~600 terms: the Pāli line where the Suttas or the Vinaya define it
+- 📖 **A term by the Canon's own definition** — for ~600 terms: the Pāli line where the Suttas or the Vinaya define it
   (*Katamañca, bhikkhave, dukkhaṁ? …*), its other uses and the similes built on it. Plus the Digital Pāli Dictionary and
   20+ Sanskrit dictionaries (Monier-Williams, Edgerton's BHS…).
 - 🔎 **Literal Pāli search with regular expressions** — every word form across the canon; `kata.*dukkha`,
@@ -122,7 +122,7 @@ Full guide: [Installation and running](https://dhamma.gift/docs/installation).
 | `get_text` | A sutta by id (`dn22`, `mn1`, `sn56.11`): the Pāli of every segment, translations by language or translator, other editions line by line |
 | `compare_editions` | A sutta, a line or a range in the six editions: a summary per edition (license, lines present, missing, differing) and the differing words |
 | `compare_translations` | One segment in the Pāli and every available translation side by side |
-| `dictionary` | The Suttas' own definition of a term (Pāli line + place), its uses and similes; Digital Pāli Dictionary; Sanskrit dictionaries |
+| `dictionary` | The definition of a term in the Suttas or the Vinaya (Pāli line + place), its uses and similes; Digital Pāli Dictionary; Sanskrit dictionaries |
 | `list_structure` | What texts exist: collections, books, suttas with titles, translation languages and translators |
 | `uposatha` | Uposatha days for the next N days at a place, with sunset, dawn and noon times |
 
