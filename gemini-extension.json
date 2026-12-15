@@ -1,0 +1,10 @@
+{
+  "name": "dhamma-gift",
+  "version": "1.0.0",
+  "description": "Dhamma.Gift: read and search the Pali Canon (Sutta and Vinaya) - 6 Pali editions compared word by word, translations, a dictionary by the Suttas' own definitions, Uposatha days. Remote, free, no key.",
+  "mcpServers": {
+    "dhamma-gift": {
+      "httpUrl": "https://api.dhamma.gift/mcp"
+    }
+  }
+}

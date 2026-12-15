@@ -64,7 +64,8 @@ No authentication. Then pick Dhamma.Gift in the **+** menu of a new chat.
 **🔵 Gemini CLI**
 
 ```bash
-gemini mcp add --transport http dhamma-gift https://api.dhamma.gift/mcp
+gemini extensions install https://github.com/dhammagift/dg-mcp
+# or: gemini mcp add --transport http dhamma-gift https://api.dhamma.gift/mcp
 ```
 
 **⚫ Grok** — [grok.com/connectors](https://grok.com/connectors) → *New Connector → Custom*, the address above, no authentication.
