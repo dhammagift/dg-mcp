@@ -25,8 +25,8 @@ Free, no account, no API key — one address, `https://api.dhamma.gift/mcp`, and
 
 ## ✨ Features
 
-- 📜 **Six Pāli editions, word by word** — the Mahāsaṅgīti beside Siam Rath (Thailand), Buddha Jayanti (Sri Lanka),
-  Chaṭṭha Saṅgāyana (Myanmar), the printed Mahāsaṅgīti of 2005 and the PTS editions, for the whole canon, with the
+- 📜 **Six Pāli editions, word by word** — Siam Rath (Thailand), Buddha Jayanti (Sri Lanka), Chaṭṭha Saṅgāyana
+  (Myanmar), the Mahāsaṅgīti (as printed in 2005 and in digital form) and the PTS editions, for the whole canon, with the
   differing words marked and each edition's license stated. No other MCP server does this.
 - 📖 **A term by the Suttas' own definition** — for ~600 terms: the Pāli line where the Suttas or the Vinaya define it
   (*Katamañca, bhikkhave, dukkhaṁ? …*), its other uses and the similes built on it. Plus the Digital Pāli Dictionary and
@@ -136,12 +136,12 @@ the Android/iOS app and the Telegram bot read. What the assistant gets is exactl
 
 | Source | License |
 |---|---|
-| Mahāsaṅgīti Tipiṭaka (the base Pāli text, via SuttaCentral bilara-data) | CC0 |
-| Mahāsaṅgīti as printed, 2005 (Dhamma Society, tipitaka2500.github.io) | CC0 |
+| Siam Rath (E-Tipitaka) | no license stated by the source |
 | Buddha Jayanti Tipiṭaka (tipitaka.lk) | CC BY-ND 4.0 |
 | Chaṭṭha Saṅgāyana Tipiṭaka (Vipassana Research Institute) | free for non-commercial use |
+| Mahāsaṅgīti as printed, 2005 (Dhamma Society, tipitaka2500.github.io) | CC0 |
+| Mahāsaṅgīti Tipiṭaka (the site's base Pāli text, via SuttaCentral bilara-data) | CC0 |
 | PTS editions (GRETIL, input by the Dhammakaya Foundation) | CC BY-SA 4.0 |
-| Siam Rath (E-Tipitaka) | no license stated by the source |
 | Dhamma.Gift's Russian translation and glossary ([dataset](https://huggingface.co/datasets/dhammagift/dg-dataset), [DOI](https://doi.org/10.5281/zenodo.23491473)) | CC BY 4.0 |
 | Other translations | their translators' terms, named in every answer |
 
